@@ -1,5 +1,3 @@
-<img width="1081" height="627" alt="Screenshot 2026-12-26 125047" src="https://github.com/user-attachments/assets/89016827-20b6-4b9c-86a5-1676a37a4541" />
-<img width="1077" height="637" alt="Screenshot 2026-12-26 130538" src="https://github.com/user-attachments/assets/2b4afbff-156e-4367-844c-570cdf216283" />
 Sbusiso Ndala | Cybersecurity Portfolio
 
 Welcome to my cybersecurity portfolio.
