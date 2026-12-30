@@ -1,1 +1,153 @@
+Project 01: Windows Security Event Analysis
 
+1. Project Overview
+
+Queried failed logon events using the wevtutil command.
+
+Recorded the findings and collected screenshots as evidence.
+
+5. Commands Used
+
+Query successful logon events
+
+wevtutil qe Security /q:"*[System[(EventID=4624)]]" /c:3 /rd:true /f:text
+
+Query failed logon events
+
+wevtutil qe Security /q:"*[System[(EventID=4625)]]" /c:5 /rd:true /f:text
+
+6. Inves
+
+This project focuses on analysing Windows Security Logs using Windows Event Viewer and the Windows Command Prompt.
+
+The purpose of the exercise was to investigate successful and failed login events and understand how Windows records authentication activity.
+
+2. Objective
+
+Understand Windows Security Logs.
+
+Identify successful login events.
+
+Identify failed login attempts.
+
+Investigate Windows Event IDs 4624 and 4625.
+
+Collect and document security evidence.
+
+Understand how authentication logs support security investigations.
+
+3. Tools Used
+
+Windows 11
+
+Windows Event Viewer
+
+Windows Command Prompt
+
+Windows Event Utility (wevtutil)
+
+4. Methodology
+
+The investigation was performed using Windows Event Viewer and the Command Prompt.
+
+The following steps were completed:
+
+Opened Windows Event Viewer.
+
+Navigated to Windows Logs and selected Security.
+
+Filtered the Security Logs using Event ID 4624.
+
+Examined the details of successful logon events.
+
+Used the Windows Command Prompt to query Event ID 4624.
+
+Filtered the Security Logs using Event ID 4625.
+
+tigation Findings
+
+Finding 1: Successful Logon – Event ID 4624
+
+Event ID 4624 records a successful logon event.
+
+The investigation identified a service logon with the following details:
+
+Event ID: 4624
+
+Logon Type: 5
+
+Target Account: SYSTEM
+
+Process: services.exe
+
+Result: Audit Success
+
+Analysis:
+
+Logon Type 5 indicates a service logon. The event shows that a service successfully authenticated using the SYSTEM account.
+
+This is a normal Windows service activity and does not automatically indicate a security incident.
+
+Finding 2: Failed Logon – Event ID 4625
+
+Event ID 4625 records a failed logon attempt.
+
+The investigation identified the following details:
+
+Event ID: 4625
+
+Logon Type: 2
+
+Result: Audit Failure
+
+Computer: SBUSISO
+
+Recorded timestamp: 2026-12-26 12:44:59 UTC
+
+Analysis:
+
+Logon Type 2 indicates an interactive logon attempt.
+
+The event confirms that an account failed to log on. Further investigation would be required to establish the reason for the failure and identify the account involved.
+
+A single failed logon does not automatically indicate a malicious activity.
+
+7. Evidence Collected
+
+The following screenshots document the investigation:
+
+Event Viewer showing successful logon events (4624).
+
+Event Viewer showing the details of a successful logon.
+
+Command Prompt output showing successful logon information (4624).
+
+Command Prompt output showing failed logon information (4625).
+
+8. Skills Demonstrated
+
+Windows Security Event Analysis
+
+Log Investigation
+
+Authentication Monitoring
+
+Evidence Collection
+
+Command-Line Investigation
+
+Basic Security Analysis
+
+Technical Report Writing
+
+9. Conclusion
+
+This practical exercise improved my understanding of Windows authentication events and Security Logs.
+
+I learned how to identify successful and failed logon events, use Event Viewer and wevtutil to investigate authentication activity, and document findings using collected evidence.
+
+These skills are important for security monitoring, alert investigation and incident response in a Security Operations Centre (SOC).
+
+Environment: Personal Windows lab.
+
+Project Type: Practical Cybersecurity Exercise.
