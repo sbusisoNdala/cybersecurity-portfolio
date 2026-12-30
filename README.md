@@ -6,61 +6,79 @@ I am a Cybersecurity Practitioner student building practical experience in secur
 
 This repository documents my hands-on cybersecurity exercises, technical projects, security investigations and learning progress.
 
-**Technical Skills**
+Technical Skills
+
 Windows Security Event Analysis
+
 Linux Log Analysis
+
 Network Reconnaissance
+
 Vulnerability Assessment
+
 Security Monitoring
+
 Evidence Collection
+
 Security Report Writing
-**Tools & Technologies**
+
+Tools & Technologies
+
 Kali Linux
+
 Nmap
+
 Wireshark
+
 Windows Event Viewer
+
 Linux
+
 Microsoft Sentinel (learning)
 
-**Practical Projects
-**
-**Windows Security Event Analysis
-**
+Practical Projects
+
+1. Windows Security Event Analysis
+
 Investigating Windows authentication events, including successful and failed login attempts.
 
-**Linux Log Analysis**
+2. Linux Log Analysis
 
 Working with Linux log files and Apache access logs to identify and understand system activity.
 
-**Network Reconnaissance**
+3. Network Reconnaissance
 
 Using Nmap to identify live hosts, open ports and running services in an authorised lab environment.
 
-**Vulnerability Assessment
-**
+4. Vulnerability Assessment
+
 Identifying potential security weaknesses and documenting findings and recommendations through practical lab exercises.
 
-**SOC Alert Investigation
-**
+5. SOC Alert Investigation
+
 Developing skills in security alert investigation, event analysis, evidence collection and incident documentation.
 
-**Education & Certifications
-**
+Education & Certifications
+
 Advanced Occupational Certificate: Cybersecurity Practitioner – In Progress
 
 Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
 System Development Qualifications
 
-**Career Interests
-**
+Career Interests
+
 Junior SOC Analyst
+
 Cybersecurity Analyst
+
 Security Operations
+
 Vulnerability Assessment
+
 Incident Response
 
-**Connect With Me**
+Connect With Me
 
 LinkedIn: https://linkedin.com/in/sbusiso-ndala-535a09393
 
